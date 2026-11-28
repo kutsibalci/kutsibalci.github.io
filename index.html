@@ -313,9 +313,40 @@
     <div class="sec-head rv">
       <span class="sec-num">02</span>
       <h2>Diğer işler</h2>
-      <p>Kapalı kaynak projelerin kodunu paylaşamıyorum, görüşmede anlatabilirim.</p>
+      <p>Açık kaynak olanların kodu GitHub'da. Kapalı kaynak projelerin kodunu paylaşamıyorum, görüşmede anlatabilirim.</p>
     </div>
     <div class="works">
+      <article class="work wide rv">
+        <div class="work-top"><span class="kind">Backend · Eşzamanlılık</span><span class="badge live">Açık kaynak · MIT</span></div>
+        <h3>Concurrent Ticketing</h3>
+        <p class="meta">20 eşzamanlı istek → 1 satış, 19 × 409</p>
+        <p class="d">Aynı koltuğun iki kez satılmasını engelleyen bir rezervasyon API'si. PostgreSQL'in xmin sütununu EF Core'da eşzamanlılık belirteci olarak kullanıyor, tabloyu kilitlemiyor. Olayları outbox deseniyle RabbitMQ'ya yayınlıyor; 119 test gerçek veritabanı konteynerlerine karşı çalışıyor.</p>
+        <ul class="chips"><li>ASP.NET Core</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Redis</li></ul>
+        <div class="links"><a class="link" href="https://github.com/kutsibalci/concurrent-ticketing" target="_blank" rel="noopener">Kaynak kod ↗</a></div>
+      </article>
+      <article class="work rv d1">
+        <div class="work-top"><span class="kind">Gerçek zamanlı · Ölçekleme</span><span class="badge live">Açık kaynak · MIT</span></div>
+        <h3>Watch Party Sync Engine</h3>
+        <p class="meta">2.500 bağlantıda p95: 258 ms → 14 ms</p>
+        <p class="d">Birlikte video izlemek için gerçek zamanlı senkronizasyon motoru. Oda durumunu Redis Lua ile atomik güncelliyor, WebSocket katmanı yatay ölçekleniyor. İkinci sunucunun etkisini yük testiyle ölçtüm; 108 otomatik test var.</p>
+        <ul class="chips"><li>TypeScript</li><li>Node.js</li><li>Redis</li><li>WebSocket</li></ul>
+        <div class="links"><a class="link" href="https://github.com/kutsibalci/watch-party-sync-engine" target="_blank" rel="noopener">Kaynak kod ↗</a></div>
+      </article>
+      <article class="work rv">
+        <div class="work-top"><span class="kind">Web · NASA API</span><span class="badge live">Canlı</span></div>
+        <h3>Gökyüzü Takvimi</h3>
+        <p class="meta">1995'ten bugüne 11.000'den fazla gün</p>
+        <p class="d">NASA'nın her gün yayınladığı astronomi fotoğraflarını tarihe, takvime ve doğum gününe göre keşfetmek için bir web uygulaması. Yapboz ve hafıza oyunları, doğum günü kartı ve çevrimdışı çalışma var.</p>
+        <ul class="chips"><li>JavaScript</li><li>NASA API</li><li>PWA</li></ul>
+        <div class="links"><a class="link solid" href="https://kutsibalci.github.io/gokyuzu-takvimi/" target="_blank" rel="noopener">Siteyi aç ↗</a><a class="link" href="https://github.com/kutsibalci/gokyuzu-takvimi" target="_blank" rel="noopener">Kaynak kod ↗</a></div>
+      </article>
+      <article class="work wide rv d1">
+        <div class="work-top"><span class="kind">Full-stack · Rota</span><span class="badge">Kapalı kaynak</span></div>
+        <h3>EV Rota</h3>
+        <p class="meta">13 binden fazla istasyon · 262 test</p>
+        <p class="d">Türkiye'deki elektrikli araçlar için şarj durağı planlayıcısı. Durakları, istasyonun gerçekten çalışma ihtimalini gösteren ve sürücü bildirimleriyle güncellenen bir puana göre seçiyor; her durak için ulaşılabilir bir yedek istasyon gösteriyor. Hızlı, Dengeli ve Temkinli planları beklenen gecikmeyle karşılaştırıyor. Henüz yayında değil.</p>
+        <ul class="chips"><li>FastAPI</li><li>Next.js</li><li>OSRM</li><li>Leaflet</li></ul>
+      </article>
       <article class="work rv">
         <div class="work-top"><span class="kind">Backend · Staj</span><span class="badge">Kapalı kaynak</span></div>
         <h3>Redmine 7 Eklentileri</h3>

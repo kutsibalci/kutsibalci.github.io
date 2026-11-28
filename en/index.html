@@ -313,9 +313,40 @@
     <div class="sec-head rv">
       <span class="sec-num">02</span>
       <h2>Other work</h2>
-      <p>I can't share the code of closed-source projects, but I'm happy to walk through them in an interview.</p>
+      <p>The code for the open-source ones is on GitHub. I can't share the code of closed-source projects, but I'm happy to walk through them in an interview.</p>
     </div>
     <div class="works">
+      <article class="work wide rv">
+        <div class="work-top"><span class="kind">Backend · Concurrency</span><span class="badge live">Open source · MIT</span></div>
+        <h3>Concurrent Ticketing</h3>
+        <p class="meta">20 concurrent requests → 1 sale, 19 × 409</p>
+        <p class="d">A reservation API that keeps the same seat from being sold twice. It uses PostgreSQL's xmin column as an EF Core concurrency token instead of locking the table, and publishes events to RabbitMQ through an outbox. 119 tests run against real database containers.</p>
+        <ul class="chips"><li>ASP.NET Core</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Redis</li></ul>
+        <div class="links"><a class="link" href="https://github.com/kutsibalci/concurrent-ticketing" target="_blank" rel="noopener">Source code ↗</a></div>
+      </article>
+      <article class="work rv d1">
+        <div class="work-top"><span class="kind">Real-time · Scaling</span><span class="badge live">Open source · MIT</span></div>
+        <h3>Watch Party Sync Engine</h3>
+        <p class="meta">p95 at 2,500 connections: 258 ms → 14 ms</p>
+        <p class="d">A real-time sync engine for watching video together. Room state changes atomically in Redis Lua and the WebSocket layer scales horizontally. I measured what a second instance buys with a load test; 108 automated tests.</p>
+        <ul class="chips"><li>TypeScript</li><li>Node.js</li><li>Redis</li><li>WebSocket</li></ul>
+        <div class="links"><a class="link" href="https://github.com/kutsibalci/watch-party-sync-engine" target="_blank" rel="noopener">Source code ↗</a></div>
+      </article>
+      <article class="work rv">
+        <div class="work-top"><span class="kind">Web · NASA API</span><span class="badge live">Live</span></div>
+        <h3>Sky Calendar (Gökyüzü Takvimi)</h3>
+        <p class="meta">11,000+ days since 1995</p>
+        <p class="d">A web app for exploring the astronomy photo NASA publishes every day, by date, calendar or birthday. It has puzzle and memory games, a birthday card maker and works offline.</p>
+        <ul class="chips"><li>JavaScript</li><li>NASA API</li><li>PWA</li></ul>
+        <div class="links"><a class="link solid" href="https://kutsibalci.github.io/gokyuzu-takvimi/" target="_blank" rel="noopener">Open the site ↗</a><a class="link" href="https://github.com/kutsibalci/gokyuzu-takvimi" target="_blank" rel="noopener">Source code ↗</a></div>
+      </article>
+      <article class="work wide rv d1">
+        <div class="work-top"><span class="kind">Full stack · Routing</span><span class="badge">Closed source</span></div>
+        <h3>EV Rota</h3>
+        <p class="meta">13,000+ stations · 262 tests</p>
+        <p class="d">A charging-stop planner for electric cars in Turkey. It picks stops by a score for how likely each station is to actually work, updated by driver reports, and shows a reachable backup for every stop. It compares Fast, Balanced and Cautious plans by expected delay. Not deployed yet.</p>
+        <ul class="chips"><li>FastAPI</li><li>Next.js</li><li>OSRM</li><li>Leaflet</li></ul>
+      </article>
       <article class="work rv">
         <div class="work-top"><span class="kind">Backend · Internship</span><span class="badge">Closed source</span></div>
         <h3>Redmine 7 Plugins</h3>
