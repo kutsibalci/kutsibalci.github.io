@@ -7,7 +7,14 @@
 <meta name="description" content="Hüseyin Kutsi Balcı: backend development student at Anadolu University. HeatShield, EKT Akademi, Remote Connect, a logistics accounting app, Life Gate and 19 accepted open source contributions.">
 <meta property="og:title" content="Hüseyin Kutsi Balcı · Backend Developer">
 <meta property="og:description" content="A live education platform, a top-10 hackathon agent, an EV charging planner and a 3D training simulation.">
-<meta property="og:image" content="https://kutsibalci.github.io/img/hs-1.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kutsibalci.github.io/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://kutsibalci.github.io/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Home page of Hüseyin Kutsi Balcı's portfolio site">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e0f11">
 <link rel="icon" type="image/svg+xml" href="../img/logo.svg?v=2">
 <link rel="alternate" hreflang="tr" href="../">
@@ -86,6 +93,7 @@
           <button type="button" class="shot" data-target="heatshield" aria-label="HeatShield · Top 10"><span class="bar"><i></i><i></i><i></i></span><img src="../img/hs-1.webp" alt="" loading="eager"><span class="sc">HeatShield · Top 10</span></button>
           <button type="button" class="shot" data-target="arrivalguard" aria-label="ArrivalGuard"><span class="bar"><i></i><i></i><i></i></span><img src="../img/ag-1.webp" alt="" loading="eager"><span class="sc">ArrivalGuard</span></button>
           <button type="button" class="shot" data-target="ekt" aria-label="EKT Akademi · live"><span class="bar"><i></i><i></i><i></i></span><img src="../img/ekt-3.webp" alt="" loading="eager"><span class="sc">EKT Akademi · live</span></button>
+          <button type="button" class="shot" data-target="evrota" aria-label="EV Rota"><span class="bar"><i></i><i></i><i></i></span><img src="img/ev-1.webp" alt="" loading="lazy"><span class="sc">EV Rota</span></button>
           <button type="button" class="shot" data-target="remote" aria-label="Remote Connect"><span class="bar"><i></i><i></i><i></i></span><img src="../img/rc-1.webp" alt="" loading="lazy"><span class="sc">Remote Connect</span></button>
           <button type="button" class="shot" data-target="logistics" aria-label="Logistics Accounting"><span class="bar"><i></i><i></i><i></i></span><img src="../img/om-1.webp" alt="" loading="lazy"><span class="sc">Logistics Accounting</span></button>
           <button type="button" class="shot tall" data-target="src" aria-label="SRC Exam Prep"><span class="bar"><i></i><i></i><i></i></span><img src="../img/src-2.webp" alt="" loading="lazy"><span class="sc">SRC Exam Prep</span></button>
@@ -104,7 +112,7 @@
     <div class="sec-head rv">
       <span class="sec-num">01</span>
       <h2>Selected projects</h2>
-      <p>Seven projects with screenshots and measured results. Click an image to enlarge it.</p>
+      <p>Eight projects with screenshots and measured results. Click an image to enlarge it.</p>
     </div>
 
     <article class="case" id="heatshield">
@@ -197,7 +205,32 @@
       </div>
     </article>
 
-    <article class="case flip" id="remote">
+    <article class="case flip" id="evrota">
+      <div class="gallery rv">
+        <div class="stage">
+          <img class="on" src="img/ev-1.webp" alt="EV Rota charging plan from Ankara to İzmir" data-cap="Ankara → İzmir plan: 588 km, 4 charging stops, 8 h 41 min in total, with battery and elevation charts." width="1600" height="1000" loading="lazy">
+          <img src="img/ev-2.webp" alt="EV Rota plan comparison" data-cap="Fast, Balanced and Cautious plans for the same trip: expected delay from station breakdowns of about 16, 5 and 3 minutes." width="1600" height="1000" loading="lazy">
+          <img src="img/ev-3.webp" alt="EV Rota issue report form" data-cap="A driver can report which unit has what problem without an account; reports update the station's reliability score." width="1600" height="1000" loading="lazy">
+        </div>
+        <p class="cap"><span class="count"></span><span class="txt"></span></p>
+        <div class="thumbs"></div>
+      </div>
+      <div class="info rv d1">
+        <div class="badges"><span class="badge">Pre-release</span><span class="badge">Personal project</span></div>
+        <h3>EV Rota</h3>
+        <p class="one">A charging-stop planner for electric car drivers in Turkey that also weighs how likely each station is to actually work.</p>
+        <p class="desc">A station on the map can be broken, busy or slow. EV Rota gives every station a reliability score that driver reports update, builds the plan around it and shows a reachable backup for every stop. The energy estimate accounts for slope, temperature, wind and speed. The station list is pulled daily from EPDK, Turkey's energy regulator; routing, address search, elevation and map tiles run in its own Docker setup instead of external APIs.</p>
+        <div class="metrics">
+          <div class="metric"><b>13,000+</b><span>public stations pulled daily from EPDK</span></div>
+          <div class="metric"><b>16 → 3 min</b><span>expected breakdown delay; the Cautious plan is only 6 min longer</span></div>
+          <div class="metric"><b>262</b><span>automated tests, all passing</span></div>
+        </div>
+        <ul class="chips"><li>Python</li><li>FastAPI</li><li>Next.js</li><li>OSRM</li><li>Leaflet</li><li>Docker</li></ul>
+        <p class="note">Not deployed yet and no real driver reports so far; the scores on screen come from the starting value and the number of operators at a location. Screenshots are from a local install using EPDK's real station list of 24 October 2026.</p>
+      </div>
+    </article>
+
+    <article class="case" id="remote">
       <div class="gallery rv">
         <div class="stage">
           <img class="on" src="../img/rc-1.webp" alt="Remote Connect system status panel" data-cap="System status: CPU, memory and GPU graphs; running programs are grouped like Task Manager and can be closed remotely." width="1600" height="1000" loading="lazy">
@@ -228,7 +261,7 @@
       </div>
     </article>
 
-    <article class="case" id="logistics">
+    <article class="case flip" id="logistics">
       <div class="gallery rv">
         <div class="stage">
           <img class="on" src="../img/om-1.webp" alt="Accounting app dashboard" data-cap="Dashboard: receivables, payables, cash and bank, this month's freight income, fuel costs and net profit, plus upcoming document deadlines." width="1600" height="1000" loading="lazy">
@@ -280,7 +313,7 @@
       </div>
     </article>
 
-    <article class="case flip" id="lifegate">
+    <article class="case" id="lifegate">
       <div class="gallery rv">
         <div class="stage">
           <img class="on" src="../img/lg-1.webp" alt="Life Gate intervention screen" data-cap="While pressure is applied with gloved hands, the patient voices their worry and the student replies by choosing a sentence." width="1600" height="1000" loading="lazy">
@@ -316,7 +349,7 @@
       <p>The code for the open-source ones is on GitHub. I can't share the code of closed-source projects, but I'm happy to walk through them in an interview.</p>
     </div>
     <div class="works">
-      <article class="work wide rv">
+      <article class="work rv">
         <div class="work-top"><span class="kind">Backend · Concurrency</span><span class="badge live">Open source · MIT</span></div>
         <h3>Concurrent Ticketing</h3>
         <p class="meta">20 concurrent requests → 1 sale, 19 × 409</p>
@@ -332,20 +365,13 @@
         <ul class="chips"><li>TypeScript</li><li>Node.js</li><li>Redis</li><li>WebSocket</li></ul>
         <div class="links"><a class="link" href="https://github.com/kutsibalci/watch-party-sync-engine" target="_blank" rel="noopener">Source code ↗</a></div>
       </article>
-      <article class="work rv">
+      <article class="work rv d2">
         <div class="work-top"><span class="kind">Web · NASA API</span><span class="badge live">Live</span></div>
         <h3>Sky Calendar (Gökyüzü Takvimi)</h3>
         <p class="meta">11,000+ days since 1995</p>
         <p class="d">A web app for exploring the astronomy photo NASA publishes every day, by date, calendar or birthday. It has puzzle and memory games, a birthday card maker and works offline.</p>
         <ul class="chips"><li>JavaScript</li><li>NASA API</li><li>PWA</li></ul>
         <div class="links"><a class="link solid" href="https://kutsibalci.github.io/gokyuzu-takvimi/" target="_blank" rel="noopener">Open the site ↗</a><a class="link" href="https://github.com/kutsibalci/gokyuzu-takvimi" target="_blank" rel="noopener">Source code ↗</a></div>
-      </article>
-      <article class="work wide rv d1">
-        <div class="work-top"><span class="kind">Full stack · Routing</span><span class="badge">Closed source</span></div>
-        <h3>EV Rota</h3>
-        <p class="meta">13,000+ stations · 262 tests</p>
-        <p class="d">A charging-stop planner for electric cars in Turkey. It picks stops by a score for how likely each station is to actually work, updated by driver reports, and shows a reachable backup for every stop. It compares Fast, Balanced and Cautious plans by expected delay. Not deployed yet.</p>
-        <ul class="chips"><li>FastAPI</li><li>Next.js</li><li>OSRM</li><li>Leaflet</li></ul>
       </article>
       <article class="work rv">
         <div class="work-top"><span class="kind">Backend · Internship</span><span class="badge">Closed source</span></div>

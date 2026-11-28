@@ -7,7 +7,14 @@
 <meta name="description" content="Hüseyin Kutsi Balcı: Anadolu Üniversitesi Arka Yüz Yazılım Geliştirme öğrencisi. HeatShield, EKT Akademi, Life Gate ve 19 açık kaynak katkı.">
 <meta property="og:title" content="Hüseyin Kutsi Balcı · Backend Geliştirici">
 <meta property="og:description" content="Canlı eğitim platformu, hackathonda ilk 10'a giren ajan, şarj rotası planlayıcısı ve 3D eğitim simülasyonu.">
-<meta property="og:image" content="https://kutsibalci.github.io/img/hs-1.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kutsibalci.github.io/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://kutsibalci.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Hüseyin Kutsi Balcı portfolyo sitesinin ana sayfası">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e0f11">
 <link rel="icon" type="image/svg+xml" href="img/logo.svg?v=2">
 <script>
@@ -86,6 +93,7 @@
           <button type="button" class="shot" data-target="heatshield" aria-label="HeatShield · İlk 10"><span class="bar"><i></i><i></i><i></i></span><img src="img/hs-1.webp" alt="" loading="eager"><span class="sc">HeatShield · İlk 10</span></button>
           <button type="button" class="shot" data-target="arrivalguard" aria-label="ArrivalGuard"><span class="bar"><i></i><i></i><i></i></span><img src="img/ag-1.webp" alt="" loading="eager"><span class="sc">ArrivalGuard</span></button>
           <button type="button" class="shot" data-target="ekt" aria-label="EKT Akademi · canlı"><span class="bar"><i></i><i></i><i></i></span><img src="img/ekt-3.webp" alt="" loading="eager"><span class="sc">EKT Akademi · canlı</span></button>
+          <button type="button" class="shot" data-target="evrota" aria-label="EV Rota"><span class="bar"><i></i><i></i><i></i></span><img src="img/ev-1.webp" alt="" loading="lazy"><span class="sc">EV Rota</span></button>
           <button type="button" class="shot" data-target="uzaktan" aria-label="Uzaktan Bağlantı"><span class="bar"><i></i><i></i><i></i></span><img src="img/rc-1.webp" alt="" loading="lazy"><span class="sc">Uzaktan Bağlantı</span></button>
           <button type="button" class="shot" data-target="muhasebe" aria-label="Ön Muhasebe ve Lojistik"><span class="bar"><i></i><i></i><i></i></span><img src="img/om-1.webp" alt="" loading="lazy"><span class="sc">Ön Muhasebe ve Lojistik</span></button>
           <button type="button" class="shot tall" data-target="src" aria-label="SRC Sınav Soruları"><span class="bar"><i></i><i></i><i></i></span><img src="img/src-2.webp" alt="" loading="lazy"><span class="sc">SRC Sınav Soruları</span></button>
@@ -104,7 +112,7 @@
     <div class="sec-head rv">
       <span class="sec-num">01</span>
       <h2>Seçkin projeler</h2>
-      <p>Yedi proje, ekran görüntüleri ve ölçülmüş sonuçlarıyla. Görsele tıklayınca büyür.</p>
+      <p>Sekiz proje, ekran görüntüleri ve ölçülmüş sonuçlarıyla. Görsele tıklayınca büyür.</p>
     </div>
 
     <article class="case" id="heatshield">
@@ -197,7 +205,32 @@
       </div>
     </article>
 
-    <article class="case flip" id="uzaktan">
+    <article class="case flip" id="evrota">
+      <div class="gallery rv">
+        <div class="stage">
+          <img class="on" src="img/ev-1.webp" alt="EV Rota Ankara–İzmir şarj planı" data-cap="Ankara → İzmir planı: 588 km, 4 şarj durağı, toplam 8 sa 41 dk; batarya ve yükseklik grafikleriyle birlikte." width="1600" height="1000" loading="lazy">
+          <img src="img/ev-2.webp" alt="EV Rota plan karşılaştırması" data-cap="Aynı yolculuk için Hızlı, Dengeli ve Temkinli planlar: istasyon arızası kaynaklı beklenen gecikme yaklaşık 16, 5 ve 3 dakika." width="1600" height="1000" loading="lazy">
+          <img src="img/ev-3.webp" alt="EV Rota sorun bildirme formu" data-cap="Sürücü hesap açmadan hangi ünitede ne sorun olduğunu bildirebiliyor; bildirimler istasyonun güvenilirlik puanını güncelliyor." width="1600" height="1000" loading="lazy">
+        </div>
+        <p class="cap"><span class="count"></span><span class="txt"></span></p>
+        <div class="thumbs"></div>
+      </div>
+      <div class="info rv d1">
+        <div class="badges"><span class="badge">Yayın öncesi</span><span class="badge">Kişisel proje</span></div>
+        <h3>EV Rota</h3>
+        <p class="one">Türkiye'deki elektrikli araç sürücüleri için, istasyonun gerçekten çalışma ihtimalini de hesaba katan şarj durağı planlayıcısı.</p>
+        <p class="desc">Haritada görünen bir istasyon arızalı, dolu ya da yavaş olabilir. EV Rota her istasyona sürücü bildirimleriyle güncellenen bir güvenilirlik puanı veriyor, planı bu puana göre kuruyor ve her durak için ulaşılabilir bir yedek istasyon gösteriyor. Enerji tahmininde yokuş, sıcaklık, rüzgâr ve hız hesaba katılıyor. İstasyon listesi her gün EPDK'dan çekiliyor; rota, adres arama, yükseklik ve harita servisleri dış API yerine kendi Docker kurulumunda çalışıyor.</p>
+        <div class="metrics">
+          <div class="metric"><b>13.000+</b><span>EPDK'dan her gün çekilen halka açık istasyon</span></div>
+          <div class="metric"><b>16 → 3 dk</b><span>arıza kaynaklı beklenen gecikme; Temkinli plan yalnızca 6 dk daha uzun</span></div>
+          <div class="metric"><b>262</b><span>otomatik test, hepsi geçiyor</span></div>
+        </div>
+        <ul class="chips"><li>Python</li><li>FastAPI</li><li>Next.js</li><li>OSRM</li><li>Leaflet</li><li>Docker</li></ul>
+        <p class="note">Henüz yayında değil ve gerçek sürücü bildirimi yok; ekrandaki puanlar başlangıç değerinden ve konumdaki işletmeci sayısından hesaplanıyor. Görüntüler, EPDK'nın 24 Ekim 2026 tarihli gerçek istasyon listesiyle yerel kurulumdan alındı.</p>
+      </div>
+    </article>
+
+    <article class="case" id="uzaktan">
       <div class="gallery rv">
         <div class="stage">
           <img class="on" src="img/rc-1.webp" alt="Uzaktan Bağlantı bilgisayar durumu paneli" data-cap="Bilgisayar durumu: işlemci, bellek ve GPU grafikleri; çalışan programlar Görev Yöneticisi gibi gruplu ve uzaktan kapatılabiliyor." width="1600" height="1000" loading="lazy">
@@ -228,7 +261,7 @@
       </div>
     </article>
 
-    <article class="case" id="muhasebe">
+    <article class="case flip" id="muhasebe">
       <div class="gallery rv">
         <div class="stage">
           <img class="on" src="img/om-1.webp" alt="Ön Muhasebe paneli" data-cap="Panel: alacak, borç, kasa-banka, bu ayın navlun geliri, yakıt gideri ve net kârı ile yaklaşan belge vadeleri." width="1600" height="1000" loading="lazy">
@@ -280,7 +313,7 @@
       </div>
     </article>
 
-    <article class="case flip" id="lifegate">
+    <article class="case" id="lifegate">
       <div class="gallery rv">
         <div class="stage">
           <img class="on" src="img/lg-1.webp" alt="Life Gate müdahale ekranı" data-cap="Eldivenli ellerle bası uygulanırken yaralı endişesini söylüyor, öğrenci cümle seçerek cevap veriyor." width="1600" height="1000" loading="lazy">
@@ -316,7 +349,7 @@
       <p>Açık kaynak olanların kodu GitHub'da. Kapalı kaynak projelerin kodunu paylaşamıyorum, görüşmede anlatabilirim.</p>
     </div>
     <div class="works">
-      <article class="work wide rv">
+      <article class="work rv">
         <div class="work-top"><span class="kind">Backend · Eşzamanlılık</span><span class="badge live">Açık kaynak · MIT</span></div>
         <h3>Concurrent Ticketing</h3>
         <p class="meta">20 eşzamanlı istek → 1 satış, 19 × 409</p>
@@ -332,20 +365,13 @@
         <ul class="chips"><li>TypeScript</li><li>Node.js</li><li>Redis</li><li>WebSocket</li></ul>
         <div class="links"><a class="link" href="https://github.com/kutsibalci/watch-party-sync-engine" target="_blank" rel="noopener">Kaynak kod ↗</a></div>
       </article>
-      <article class="work rv">
+      <article class="work rv d2">
         <div class="work-top"><span class="kind">Web · NASA API</span><span class="badge live">Canlı</span></div>
         <h3>Gökyüzü Takvimi</h3>
         <p class="meta">1995'ten bugüne 11.000'den fazla gün</p>
         <p class="d">NASA'nın her gün yayınladığı astronomi fotoğraflarını tarihe, takvime ve doğum gününe göre keşfetmek için bir web uygulaması. Yapboz ve hafıza oyunları, doğum günü kartı ve çevrimdışı çalışma var.</p>
         <ul class="chips"><li>JavaScript</li><li>NASA API</li><li>PWA</li></ul>
         <div class="links"><a class="link solid" href="https://kutsibalci.github.io/gokyuzu-takvimi/" target="_blank" rel="noopener">Siteyi aç ↗</a><a class="link" href="https://github.com/kutsibalci/gokyuzu-takvimi" target="_blank" rel="noopener">Kaynak kod ↗</a></div>
-      </article>
-      <article class="work wide rv d1">
-        <div class="work-top"><span class="kind">Full-stack · Rota</span><span class="badge">Kapalı kaynak</span></div>
-        <h3>EV Rota</h3>
-        <p class="meta">13 binden fazla istasyon · 262 test</p>
-        <p class="d">Türkiye'deki elektrikli araçlar için şarj durağı planlayıcısı. Durakları, istasyonun gerçekten çalışma ihtimalini gösteren ve sürücü bildirimleriyle güncellenen bir puana göre seçiyor; her durak için ulaşılabilir bir yedek istasyon gösteriyor. Hızlı, Dengeli ve Temkinli planları beklenen gecikmeyle karşılaştırıyor. Henüz yayında değil.</p>
-        <ul class="chips"><li>FastAPI</li><li>Next.js</li><li>OSRM</li><li>Leaflet</li></ul>
       </article>
       <article class="work rv">
         <div class="work-top"><span class="kind">Backend · Staj</span><span class="badge">Kapalı kaynak</span></div>
