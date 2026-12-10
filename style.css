@@ -1303,3 +1303,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .brand:hover .logo { transform: none; }
 :root[data-theme="light"] .brand .logo rect { fill: #161b22; }
 :root[data-theme="light"] .brand .logo path:first-of-type { stroke: none; }
+
+/* Uzun alt başlık menüyü sıkıştırmasın */
+.nav a { white-space: nowrap; }
+.brand-text small { white-space: nowrap; }
+@media (max-width: 1180px) and (min-width: 981px) { .brand-text small { display: none; } }
+@media (max-width: 640px) { .brand-text small { white-space: normal; } }
+@media (max-width: 400px) { .brand-text small { display: none; } }
